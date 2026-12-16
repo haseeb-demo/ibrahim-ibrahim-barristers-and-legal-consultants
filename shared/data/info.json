@@ -1,0 +1,105 @@
+{
+  "longitude": 74.3507648,
+  "input_id": "130c2a84-71b1-4861-b4ee-ba46193c8435",
+  "link": "https://www.google.com/maps/place/IBRAHIM+%26+IBRAHIM+%7C+BARRISTERS+AND+LEGAL+CONSULTANTS/data=!4m7!3m6!1s0x391905c85fe1b7cb:0x9ad0c0ff2b89a474!8m2!3d31.5132304!4d74.3507648!16s%2Fg%2F11rfrv_swc!19sChIJy7fhX8gFGTkRdKSJK__A0Jo?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "11155628479176352884",
+  "title": "IBRAHIM & IBRAHIM | BARRISTERS AND LEGAL CONSULTANTS",
+  "categories": [
+    "Law firm"
+  ],
+  "category": "Law firm",
+  "address": "OFFICE NO. 11-12, 4th Floor, IBRAHIM & IBRAHIM | BARRISTERS AND LEGAL CONSULTANTS, Al Hafeez Tower, MM Alam Rd, Block C1 Block C 1 Gulberg III, Lahore, 54000, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "10:30 AM–5:30 PM"
+    ],
+    "Monday": [
+      "10:30 AM–5:30 PM"
+    ],
+    "Saturday": [
+      "10 AM–3 PM"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "10:30 AM–5:30 PM"
+    ],
+    "Tuesday": [
+      "10:30 AM–5:30 PM"
+    ],
+    "Wednesday": [
+      "10:30 AM–5:30 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 321 7006698",
+  "plus_code": "G972+78 Lahore, Pakistan",
+  "review_count": 1,
+  "review_rating": 5,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+  },
+  "latitude": 31.513230399999998,
+  "longtitude": 74.3507648,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfOvIv4TDjfKgfFcMJES98Jevg8DZyFdNtRmdvYkCExCkqLFwMhWufYPee8gOtRmbfd6Gwruo9LFsi5hPngclkvJS0kduAvzAIjLa8MYFeJTiQ3DnxHk38UWhT1AMbRkOi3w0zN7Q=w408-h725-k-no",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x391905c85fe1b7cb:0x9ad0c0ff2b89a474",
+  "street_view_url": "",
+  "place_id": "ChIJy7fhX8gFGTkRdKSJK__A0Jo",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "114212661162249031677",
+    "name": "IBRAHIM & IBRAHIM | BARRISTERS AND LEGAL CONSULTANTS (Owner)",
+    "link": "https://www.google.com/maps/contrib/114212661162249031677"
+  },
+  "complete_address": {
+    "borough": "Block C1 Block C 1 Gulberg III",
+    "street": "OFFICE NO. 11-12, 4th Floor, Al Hafeez Tower, MM Alam Rd",
+    "city": "Lahore",
+    "postal_code": "54000",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [
+    {
+      "Name": "Abbas Tahir",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJmPIG8SN2s_EUOiZb5O52BnJZ2eOo2PAr9ERQwL-e1fp2qfw=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "",
+      "Images": null,
+      "When": "2 weeks ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xwR1FtTlRNSGQzU21oRk5XNXRhbXhPWVhRMmVYYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/102299627626162016078/reviews?hl=en-US",
+      "posted_at_unix_micros": 1795287207773104,
+      "updated_at_unix_micros": 1795287207773104,
+      "language": "",
+      "translated_lang": "",
+      "text_original": "",
+      "text_translated": "",
+      "published_at": "2026-11-21T18:53:27.773104Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
